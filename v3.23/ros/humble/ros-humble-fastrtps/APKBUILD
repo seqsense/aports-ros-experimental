@@ -1,11 +1,11 @@
 pkgname=ros-humble-fastrtps
 _pkgname=fastrtps
-pkgver=2.6.12
+pkgver=2.6.13
 pkgrel=0
 pkgdesc="$_pkgname package for ROS humble"
 url="https://www.eprosima.com/"
 arch="all"
-license="Apache 2.0"
+license="Apache-2.0"
 
 depends="ros-humble-fastcdr ros-humble-foonathan-memory-vendor ros-humble-ros-workspace"
 makedepends="asio-dev chrpath cmake openssl-dev py3-rosdep py3-rosinstall-generator py3-setuptools py3-vcstool python3-dev ros-humble-fastcdr ros-humble-fastcdr-dev ros-humble-foonathan-memory-vendor ros-humble-foonathan-memory-vendor-dev ros-humble-ros-workspace-dev tinyxml2-dev"
@@ -34,7 +34,7 @@ fi
 rosinstall="- git:
     local-name: fastrtps
     uri: https://github.com/ros2-gbp/fastdds-release.git
-    version: release/humble/fastrtps/2.6.12-1
+    version: release/humble/fastrtps/2.6.13-1
 "
 
 prepare() {
